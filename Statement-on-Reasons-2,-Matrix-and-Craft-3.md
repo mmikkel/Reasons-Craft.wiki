@@ -1,5 +1,3 @@
-# Statement on Reasons 2, Matrix and Craft 3 (June 2017)
-
 Hi, I'm Mats, the author of the Reasons plugin for Craft CMS. Craft 3 is on the horizon, and on that note I'd like to make a few things clear about the future of the plugin.
 
 The gist: I am retiring Reasons. There's a few things that led to this decision, but most importantly: A few weeks ago, Brad Bell of Pixel & Tonic made it clear in the official Craft CMS Slack that field layout conditionals will, at some point, definitely make it to core. This is excellent news, but it does make Reasons redundant and as a consequence, I won't be spending the hours to get Reasons working on Craft 3.
