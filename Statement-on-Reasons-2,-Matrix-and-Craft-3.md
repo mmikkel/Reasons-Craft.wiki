@@ -1,4 +1,4 @@
-#Statement on Reasons 2, Matrix and Craft 3 (June 2017)
+# Statement on Reasons 2, Matrix and Craft 3 (June 2017)
 
 Hi, I'm Mats, the author of the Reasons plugin for Craft CMS. Craft 3 is on the horizon, and on that note I'd like to make a few things clear about the future of the plugin.
 
