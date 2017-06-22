@@ -4,7 +4,7 @@ Craft 3 is on the horizon, and on that note I'd like to make a few things clear 
 
 The gist: I am retiring Reasons. There's a few things that led to this decision, but most importantly: A few weeks ago, Brad Bell of Pixel & Tonic made it clear in the official Craft CMS Slack that field layout conditionals will, at some point, definitely make it to core. This is excellent news, but it does make Reasons redundant and as a consequence, I won't be spending the hours to get Reasons working on Craft 3.
 
-To be clear, Brad didn't discuss the core feature's implementation, functionality, when it'll be available nor how it'll compare to Reasons. I'd say it's probably a safe bet that it'll be a Craft 3 feature only, though. In any case – hopefully, the core feature will be even better than Reasons, and a short wait.
+To be clear, Brad didn't discuss the core feature's implementation, functionality, when it'll be available nor how it'll compare to Reasons. Hopefully, it'll be even better than Reasons, and a short wait.
 
 I appreciate that there's probably a fair number of Craft sites out there currently using Reasons. Whenever the core feature is available in Craft 3, I'll definitely look into creating some sort of conversion script for existing Reasons conditionals. No promises, but I'd hate for Reasons to become one of those legacy plugins holding sites back from upgrading. If a conversion script isn't feasible, I'd hope that manually re-creating conditionals using the core feature will be a relatively quick and painless effort.
 
